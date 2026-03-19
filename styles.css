@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#hiwelcome {
+  background-color: #B8C7E6FF;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;        
+  background: #B8C7E6FF;
+  padding: 0 24px;            
+  /* border: 0px era un typo "boder", lo corregí */
+}
+
+.brand {
+  display: flex;
+  align-items: center;        
+  gap: 9px;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;                 
+  list-style: none;           
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;      
+  color: #ffffff;             
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  opacity: 0.75;             
+  transition: opacity 0.2s;
+  
+}nav ul li a {
+  text-decoration: none;
+  padding-bottom: 5px;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+nav ul li a.active {
+  border-bottom: 3px solid #AEC6CF;
+}
+.episodes-list li:nth-child(1) {
+  background-color: #B2DFDB;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.episodes-list li:nth-child(2) {
+  background-color: #FFFFFF;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.episodes-list li:nth-child(3) {
+  background-color: #D8B4E2;
+  padding: 15px;
+  border-radius: 10px;
+}
